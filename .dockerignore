@@ -1,0 +1,6 @@
+evidencias/
+*.jpeg
+*.jpg
+*.png
+.git
+__pycache__/
